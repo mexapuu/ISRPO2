@@ -1,0 +1,14 @@
+C:\labs\isrpo2\backend\bin\Debug\net10.0\backend.exe
+C:\labs\isrpo2\backend\bin\Debug\net10.0\backend.deps.json
+C:\labs\isrpo2\backend\bin\Debug\net10.0\backend.runtimeconfig.json
+C:\labs\isrpo2\backend\bin\Debug\net10.0\backend.dll
+C:\labs\isrpo2\backend\bin\Debug\net10.0\backend.pdb
+C:\labs\isrpo2\backend\obj\Debug\net10.0\backend.GeneratedMSBuildEditorConfig.editorconfig
+C:\labs\isrpo2\backend\obj\Debug\net10.0\backend.AssemblyInfoInputs.cache
+C:\labs\isrpo2\backend\obj\Debug\net10.0\backend.AssemblyInfo.cs
+C:\labs\isrpo2\backend\obj\Debug\net10.0\backend.csproj.CoreCompileInputs.cache
+C:\labs\isrpo2\backend\obj\Debug\net10.0\backend.dll
+C:\labs\isrpo2\backend\obj\Debug\net10.0\refint\backend.dll
+C:\labs\isrpo2\backend\obj\Debug\net10.0\backend.pdb
+C:\labs\isrpo2\backend\obj\Debug\net10.0\backend.genruntimeconfig.cache
+C:\labs\isrpo2\backend\obj\Debug\net10.0\ref\backend.dll
